@@ -1,0 +1,13 @@
+Fichier source lu : Kernel/Runtime/NKXR/src/NKXR/AR/NkArCalibration.cpp (et son en-tete NkArCalibration.h, 552 lignes)
+
+Decision 1 :
+Supposer par defaut le centre optique au milieu de l'image (mAssumeCentered = true) pour reduire les contraintes de Zhang a un systeme lineaire a deux inconnues (1/fx^2, 1/fy^2).
+Ce que cela evite : cela evite le sous-contrainte et la derive aberrante du point principal quand on dispose de peu d'angles differents ; lors des mesures de l'auteur, resoudre le centre optique libre donnait une valeur physiquement impossible de -186 pixels sur une image large de 720, ce qui empoisonnait ensuite toutes les estimations de pose.
+
+Decision 2 :
+Filtrer les vues candidates en AddView() selon une difference minimale de forme normalisee (centre et echelle retires, seuil mMinShapeDifference = 0.14f) et exiger au moins 12 coins par vue.
+Ce que cela evite : cela evite qu'une simple translation de la planche ou un leger tremblement de main n'accumule six vues quasi identiques en un sixieme de seconde, ce qui gonflerait artificiellement le compteur de vues tout en laissant le systeme sous-determine et en produisant une focale fausse.
+
+Decision 3 :
+Dans ComputeHomography(), appliquer une normalisation isotrope aux points 2D avant de construire le systeme normal, utiliser le pivot partiel dans SolveLinear(), et dans NkArRenderCalibrationBoard(), multiplier la taille de rendu du marqueur par (gridBits + 4) / (gridBits + 2).
+Ce que cela evite : la normalisation isotrope et le pivot partiel evitent que le melange d'unites en metres (10^-2) et en pixels (10^3) ne rende la matrice numeriquement sourde avec des reponses absurdes au lieu d'un echec franc ; quant au facteur de marge blanche dans le rendu de la planche, il evite que le carre noir reellement mesure soit plus petit d'un tiers que markerSizeMeters, ce qui fausserait toute l'echelle physique de la calibration.

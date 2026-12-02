@@ -1,0 +1,13 @@
+Fichier source lu : Kernel/Runtime/NKXR/src/NKXR/AR/NkArCalibration.cpp (et son en-tete NkArCalibration.h, 552 lignes)
+
+Ma question :
+Comment le code passe-t-il d'une image contenant des marqueurs detectes a l'estimation validee des focales (fx, fy) tout en rejetant les captures redondantes ?
+
+Le chemin que j'ai suivi :
+1. Au demarrage, Initialize() enregistre la description de la planche mBoard, la taille de l'image (mWidth, mHeight) et vide mViews.
+2. Pour chaque nouvelle image, l'appelant invoque AddView(detections). La fonction parcourt chaque detection et appelle mBoard.CenterOf(detections[i].id, cx, cy) pour filtrer les marqueurs etrangers et placer les 4 coins du carre noir en metres dans l'ordre horaire strict correspondant aux coins image.
+3. Si la vue fournit moins de 12 correspondances (moins de 3 marqueurs de la planche), AddView() retourne false immediatement.
+4. Sinon, AddView() normalise les points image (soustraction du centroide et division par le rayon moyen) pour n'en garder que la forme, puis compare cette forme a toutes les vues deja stockees dans mViews ; si la distance moyenne est inferieure au seuil mMinShapeDifference (0.14), la vue est jugee trop proche en angle et rejetee.
+5. Pour une vue suffisamment nouvelle, AddView() appelle ComputeHomography(), qui applique une normalisation isotrope (origine au centre, distance moyenne sqrt(2)), monte le systeme normal a 8 inconnues des moindres carres DLT, le resout avec SolveLinear(), denormalise la matrice 3x3 et stocke la vue et son homographie dans mViews.
+6. Une fois IsReady() atteint (ou au moins 3 vues disponibles), Solve() est appele. Quand mAssumeCentered est vrai, il recentre tous les points image sur (mWidth/2, mHeight/2), recalcule une homographie centree par vue et accumule les deux contraintes lineaires de Zhang en (1/fx^2, 1/fy^2) dans un systeme 2x2 resolu par SolveLinear(). (Si cette voie echoue, il bascule sur le systeme complet a 6 inconnues resolu par SmallestEigenvector()).
+7. Enfin, apres avoir extrait fx, fy et calcule fovXDegrees, Solve() boucle sur toutes les vues stockees pour reprojeter chaque coin de la planche via son homographie et calculer reprojectionErrorPixels avant de retourner NkArCalibrationResult.

@@ -1,0 +1,13 @@
+Fichier source lu : Kernel/Runtime/NKXR/src/NKXR/AR/NkArCalibration.cpp (et son en-tete NkArCalibration.h, 552 lignes)
+
+Ce que ce fichier expose :
+- La structure NkArCalibrationBoard decrivant la grille de marqueurs (cols, rows, gridBits, firstId, markerSizeMeters, spacingMeters) et sa methode CenterOf(id, outX, outY) qui donne le centre d'un marqueur dans le repere de la planche.
+- La structure NkArCalibrationResult contenant le statut de validite (valid), les parametres intrinseques de camera (intrinsics), le nombre de vues utilisees (viewsUsed), l'erreur moyenne de reprojection en pixels (reprojectionErrorPixels) et le champ de vision horizontal en degres (fovXDegrees).
+- La classe NkArCalibration exposant l'interface publique de calibration :
+  - Initialize(board, imageWidth, imageHeight) pour configurer la planche et les dimensions d'image ;
+  - Reset() pour effacer les vues accumulees ;
+  - AddView(detections) pour soumettre les marqueurs detectes d'une image ;
+  - GetViewCount() et IsReady() pour suivre le nombre de vues utiles accumulees ;
+  - Solve() pour resoudre la geometrie de l'objectif et retourner un NkArCalibrationResult ;
+  - SetAssumeCenteredPrincipalPoint(centered) pour activer ou non l'hypothese de centre optique au milieu de l'image.
+- La fonction libre NkArRenderCalibrationBoard(board, outGray, outWidth, outHeight) qui dessine la planche de calibration en niveaux de gris dans un tampon alloue par l'appelant.

@@ -1,0 +1,7 @@
+--- fabrique_sim.cpp
++++ fabrique_casque.cpp
+@@ -173,3 +173,3 @@
+ 	xrDesc.window = &window;
+-	xrDesc.backend = nkxr::NkXrBackendType::NK_XR_BACKEND_SIMULATOR;
++	xrDesc.backend = nkxr::NkXrBackendType::NK_XR_BACKEND_OPENXR;
+ 	xrDesc.renderScale = 0.85f;
