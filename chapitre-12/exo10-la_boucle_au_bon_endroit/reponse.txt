@@ -1,0 +1,8 @@
+Ce qui etait double :
+Dans la version fautive de `trame.cpp`, la mise a jour de la scene (`sceneTime += fixedDt`, `scenePosMilli += 14` et le compteur d'etapes de scene) etait placee a l'interieur de la boucle des deux yeux (`for (uint32 e = 0; e < nkxr::NK_XR_EYE_COUNT; ++e)`). Chaque trame executait donc deux mises a jour de la scene au lieu d'une (`scene : 2` dans `avant.txt`), doublant l'avancement temporel et spatial de la simulation.
+
+Ce que la correction a rendu :
+En sortant la mise a jour de la scene hors de la boucle des yeux, chaque trame ne met a jour la scene qu'une seule fois (`scene : 1` dans `apres.txt`), avant le rendu de l'oeil gauche et de l'oeil droit qui partagent ainsi exactement le meme instant `animTime`. La position en milliemes passe de `560` a la trame 20 dans `avant.txt` (+28 par trame) a `280` dans `apres.txt` (+14 par trame), soit exactement la vitesse attendue, tout en evitant de recalculer l'etat de la scene deux fois.
+
+Comment je l'ai vu sans mesurer :
+Sans meme regarder les compteurs, le symptome est immediatement visible a l'ecran : le cube central en rotation (vise dans `avant.png` a la trame 20) tourne deux fois trop vite par rapport a sa vitesse normale, et dans un casque les deux yeux pourraient meme voir deux instants legerement differents d'un objet en mouvement rapide.

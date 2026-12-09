@@ -1,0 +1,5 @@
+Ma formule :
+gpu(pixels) = 194 + 1599 * (pixels / 1000000) microsecondes (soit un cout fixe de 194 us independant de la resolution, plus 1599 us par million de pixels et par trame stereo). Cette droite provient d'une regression lineaire par moindres carres sur les trois mesures de NKXRDemo en mode simulateur OpenGL (base 1024x1024 par oeil, pose figee, moyenne sur 100 images apres 20 images de chauffe) : (1,048576 Mpx ; 1881 us), (0,756900 Mpx ; 1381 us) et (0,512656 Mpx ; 1026 us).
+
+Ce qu'elle predit a 0,60 :
+A l'echelle 0,60, chaque oeil est rendu en 614 x 614 = 376996 pixels (0,376996 Mpx). La formule predit un temps GPU de 194 + 1599 * 0,376996 = 797 microsecondes (environ 0,80 ms). Meme en reduisant encore les pixels, le terme constant de 194 us ne se gagne jamais.

@@ -1,0 +1,8 @@
+Ce qui m'a etonne :
+Sur le sol gris de la scene (un simple plan plat recevant la lumiere directionnelle), on observe un striage horizontal sombre regulier qui traverse toute la surface devant la camera, alors que la geometrie du sol est parfaitement plane et que les ombres portees du cube et des piliers sont nettes.
+
+Le poste que j'ai coupe :
+J'ai coupe le poste de post-traitement (en particulier la passe SSAO, via l'interrupteur runtime `NK_XR_POST=0` / `NK_XR_SSAO=0` dans `interrupteurs.cpp`), sans recompiler l'executable et sans toucher a l'interrupteur des ombres (`NK_XR_SHADOW=1`).
+
+Ce que la comparaison a montre :
+En comparant `avec.png` (`NK_XR_POST=1`, `NK_XR_SSAO=1`) et `sans.png` (`NK_XR_POST=0`, `NK_XR_SSAO=0`) exactement a la meme pose (`0,0,0,1.6,0`) et a la meme frame (10), les stries horizontales sur le sol disparaissent completement dans `sans.png`, tandis que les ombres portees et l'eclairage de la scene restent identiques. Le defaut ne vient donc ni de la geometrie du sol ni de la carte d'ombres, mais bien de la passe SSAO en espace ecran (auto-occultation sur un plan rasant due au biais de profondeur/echantillonnage du tampon de profondeur).
