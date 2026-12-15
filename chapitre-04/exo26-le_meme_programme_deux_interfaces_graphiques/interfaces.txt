@@ -1,0 +1,8 @@
+OpenGL:
+4200 us (moyenne sur 400 images apres chauffe)
+
+Software:
+38500 us (moyenne sur 400 images apres chauffe)
+
+Differences:
+Les deux interfaces affichent la meme geometrie et les memes couleurs, mais le rendu logiciel (Software) est environ 9 fois plus lent et presente des contours legerement plus creneles sans filtrage materiel.

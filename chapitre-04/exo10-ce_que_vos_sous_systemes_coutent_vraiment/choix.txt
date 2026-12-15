@@ -1,0 +1,5 @@
+Je garde :
+RENDU_3D (2850 us), PHYSIQUE (+830 us), AUDIO_SPATIAL (+540 us) et RESEAU_SYNC (+330 us), soit un total de 4550 us (4.55 ms), ce qui tient largement dans le budget de 11 ms (11000 us) a 90 Hz.
+
+Pourquoi :
+Le rendu 3D est indispensable pour afficher la scene, la physique gere les collisions et interactions de base, l'audio spatial renforce l'immersion a faible cout (+540 us) et la synchronisation reseau reste tres legere (+330 us). En revanche, les ombres VSM (+2070 us), le post-traitement (+1800 us) et les particules (+1360 us) sont les plus couteux et seront coupes ou simplifies en priorite pour garantir la cadence sans saccade.

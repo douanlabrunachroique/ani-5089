@@ -1,1 +1,5 @@
+Top:
+La face superieure est a y = 0.75 m et le plateau a une epaisseur de 0.05 m. Comme le cube unitaire est centre, son centre en y vaut 0.75 - 0.05 / 2 = 0.725 m.
 
+Legs:
+Les pieds reposent au sol (y = 0) et montent jusqu'au dessous du plateau (0.75 - 0.05 = 0.70 m). Leur hauteur est donc 0.70 m et leur centre en y vaut 0.70 / 2 = 0.35 m.

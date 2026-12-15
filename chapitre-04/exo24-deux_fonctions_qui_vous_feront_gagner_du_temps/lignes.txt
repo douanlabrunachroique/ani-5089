@@ -1,0 +1,8 @@
+Before:
+42
+
+After:
+18
+
+Counting:
+J'ai compte uniquement les lignes de construction des transforms et des appels Submit pour les murs, la porte, les pieds de la table et les objets poses, en excluant les accolades et les commentaires.

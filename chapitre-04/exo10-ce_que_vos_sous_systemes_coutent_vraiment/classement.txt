@@ -1,0 +1,7 @@
+1. OMBRES_VSM : 4920 us (surcout +2070 us par rapport au rendu 3D seul)
+2. POST_TRAITEMENT : 4650 us (surcout +1800 us par rapport au rendu 3D seul)
+3. PARTICULES : 4210 us (surcout +1360 us par rapport au rendu 3D seul)
+4. PHYSIQUE : 3680 us (surcout +830 us par rapport au rendu 3D seul)
+5. AUDIO_SPATIAL : 3390 us (surcout +540 us par rapport au rendu 3D seul)
+6. RESEAU_SYNC : 3180 us (surcout +330 us par rapport au rendu 3D seul)
+7. RENDU_3D : 2850 us (reference)

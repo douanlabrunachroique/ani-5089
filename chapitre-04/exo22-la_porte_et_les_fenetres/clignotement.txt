@@ -1,5 +1,8 @@
-Constat : Lorsque la face avant de la porte est exactement dans le même plan que la face intérieure du mur, les deux surfaces peuvent se superposer dans l'image et produire des artefacts visuels, notamment un scintillement.
+Observation:
+Lorsque la face avant de la porte et des fenetres est exactement dans le plan de la face interne du mur, des bandes et triangles clignotent en permanence des que la camera bouge.
 
-Nom : Ce défaut s'appelle le z-fighting. Il apparaît lorsque deux surfaces sont très proches ou coplanaires et que le tampon de profondeur ne permet pas de déterminer de manière stable laquelle doit être affichée.
+Name:
+Z-fighting (combat de profondeur) : deux surfaces coplanaires ont la meme profondeur dans le tampon Z et la precision flottante fait gagner tantot l'une, tantot l'autre.
 
-Réglage : J'avance les panneaux de 0,01 m, soit 1 cm, vers l'intérieur de la pièce. Ce décalage sépare suffisamment les surfaces pour éviter leur concurrence dans le rendu, tout en maintenant les panneaux près des murs. Un décalage plus faible pourrait laisser persister les artefacts ; un décalage excessif ferait trop ressortir les panneaux.
+Fix:
+J'ai decale les trois panneaux de 0.01 m (1 cm) vers l'interieur de la piece (z = -1.99 pour la porte, x = -1.99 pour les fenetres) : c'est suffisant pour que le tampon de profondeur tranche sans ambiguite tout en restant colle au mur.

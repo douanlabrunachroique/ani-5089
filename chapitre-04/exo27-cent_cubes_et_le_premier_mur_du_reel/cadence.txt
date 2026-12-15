@@ -1,0 +1,2 @@
+Found:
+Un par un : le seuil de chute sous 60 Hz apparait autour de 650 cubes (650 drawCalls, 58.4 fps). En regroupant les cubes en un seul appel (drawCalls = 1, AABB englobante globale), la cadence remonte au plafond de vsync et le nouveau seuil depasse 4000 cubes.

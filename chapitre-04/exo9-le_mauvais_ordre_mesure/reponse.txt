@@ -1,0 +1,5 @@
+Facteur :
+Le centre du mur du fond passe de (0, 1.25, -2.0) a (0, 3.125, -0.4) : la hauteur est multipliee par 2.5 (facteur d'echelle Y) et la profondeur est multipliee par 0.2 (facteur d'echelle Z).
+
+Pourquoi :
+En appliquant Scale * Translate au lieu de Translate * Scale, la matrice d'echelle s'applique apres la translation et multiplie donc aussi les coordonnees de translation du mur par les facteurs d'echelle (sx, sy, sz).

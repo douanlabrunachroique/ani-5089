@@ -1,0 +1,8 @@
+Direction:
+En passant la direction a (0.8, -0.3, 0.5), l'eclairage devient rasant : les faces laterales de la table et de la porte gagnent en contraste, mais les recoins opposes deviennent tres sombres.
+
+Intensity:
+En passant l'intensite de 3.0 a 9.0, les surfaces claires saturent vers le blanc et les details de la table disparaissent, mais les zones d'ombre deviennent plus lisibles.
+
+Shadows:
+En activant castShadow = true avec NK_SS_SHADOW, la table projette une ombre nette sur le sol, ce qui ancre visuellement les quatre pieds au sol au lieu de les laisser flotter.
