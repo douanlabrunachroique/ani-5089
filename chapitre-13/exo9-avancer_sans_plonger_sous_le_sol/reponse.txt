@@ -1,0 +1,11 @@
+les quatre fautes de la version naturelle :
+1. Elle prend la direction brute du regard sans mettre sa composante verticale a zero (`forward.y = 0.f`), donc regarder vers ses pieds et pousser le manche fait plonger sous le sol.
+2. Elle ne renormalise pas le vecteur aplati avant de calculer le deplacement, ce qui ralentit la marche des qu'on incline la tete vers le haut ou le bas.
+3. Elle ne deduit pas la droite au sol par un quart de tour propre dans le plan horizontal (`flatRight = (-flatForward.z, 0, flatForward.x)`), ce qui peut incliner les pas de cote.
+4. Elle ne protege pas contre le regard vertical pur (`forwardLen` proche de zero quand on regarde droit au zenith ou droit aux pieds), ou la division par zero produirait des NaN.
+
+ce que j'applique au decalage :
+J'applique le decalage de monde (`worldOffset`) a tout ce qui est ancre dans le monde : la camera de chaque oeil (`view.position + worldOffset`), les mains suivies, les articulations et les objets tenus, afin que les mains ne restent pas derriere a l'ancienne position du monde.
+
+pourquoi je n'ecris jamais dans la pose :
+La pose suivie vient du runtime XR et represente la verite physique de la tete et des mains ; ecrire dedans casse la prediction temporelle du casque et est de toute facon ecrase a la trame suivante par la nouvelle lecture de pose.

@@ -1,0 +1,5 @@
+Ce que l'utilisateur sent avec le seuillage :
+Au moment où le pouce quitte la zone morte, le personnage démarre brutalement avec un à-coup sec au lieu de glisser doucement depuis l'arrêt. L'utilisateur perd tout contrôle fin aux faibles amplitudes : impossible d'ajuster lentement sa position ou de s'approcher d'un objet sans recevoir une poussée soudaine, ce qui provoque une contradiction immédiate entre la vue et l'oreille interne dès le début du mouvement.
+
+Pourquoi je retire la zone morte :
+Retirer la zone morte et remettre le reste de la course à l'échelle supprime cet à-coup au démarrage : la vitesse repart exactement de zéro au bord du seuil et augmente de façon continue et progressive à mesure que l'on pousse le manche. L'utilisateur retrouve une plage de contrôle douce pour les petits déplacements, tout en conservant l'immobilité complète quand le manche est relâché.

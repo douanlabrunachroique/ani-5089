@@ -1,0 +1,5 @@
+ce que ces trois fiches ont en commun :
+Les trois personnes n'ont pas ecrit l'application et n'anticipent donc pas les mouvements virtuels. Toutes les trois ont ressenti un malaise des les premieres minutes lors des rotations au stick ou des translations continues sans repere fixe, avec des symptomes precis (vertige, lourdeur a l'estomac, perte de reperes) des que l'oeil contredit l'oreille interne.
+
+puis ce que je change dans mon application :
+Je mets la teleportation et la rotation par crans (45 degres) par defaut des le premier lancement, j'active le vignettage de confort automatiquement pendant tout deplacement continu, et je supprime toute acceleration progressive au profit d'une vitesse constante ou d'un saut instantane.
