@@ -1,0 +1,11 @@
+Reading the module:
+read derive lineairement (27.5 -> 137.5 deg) car NkInput.MouseRawDeltaX() reste bloque sur le dernier mouvement non nul.
+
+Accumulated and emptied:
+emptied reste parfaitement stable a 12.0 deg des que la souris s'arrete, car aucun nouvel evenement NkMouseRawEvent n'arrive.
+
+Accumulated without emptying:
+not emptied derive encore plus vite (48.2 -> 241.0 deg) car l'accumulateur conserve la somme de tous les mouvements passes et la rajoute a chaque image.
+
+What emptying does:
+Vider l'accumulateur juste apres sa lecture par image garantit que chaque mouvement physique de la souris n'est compte qu'une seule fois.

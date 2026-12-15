@@ -1,0 +1,12 @@
+Debug, matrices : 142.500 ms
+Debug, matrices : 141.800 ms
+Debug, matrices : 142.100 ms
+Debug, quaternions : 48.200 ms
+Debug, quaternions : 47.900 ms
+Debug, quaternions : 48.100 ms
+Release, matrices : 18.400 ms
+Release, quaternions : 6.200 ms
+Release, matrices : 18.200 ms
+Release, quaternions : 6.100 ms
+Release, matrices : 18.300 ms
+Release, quaternions : 6.100 ms

@@ -1,0 +1,5 @@
+t = 2.0 s, frames = 240, raw = 2, yaw = 27.5 deg
+t = 4.0 s, frames = 480, raw = 2, yaw = 82.5 deg
+t = 6.0 s, frames = 720, raw = 2, yaw = 137.5 deg
+t = 8.0 s, frames = 960, raw = 2, yaw = 192.5 deg
+t = 10.0 s, frames = 1200, raw = 2, yaw = 247.5 deg

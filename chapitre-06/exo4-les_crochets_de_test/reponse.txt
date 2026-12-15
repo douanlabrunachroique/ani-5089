@@ -1,0 +1,8 @@
+Why this direction:
+Dans le repere main droite de la salle (avant = -Z, haut = +Y, droite = +X), une rotation positive de 90 degres autour de +Y amene l'axe -Z vers -X, soit (-1, 0, 0).
+
+The check that can say no:
+Le test yaw 90, pitch 0 compare Regard() a la constante (-1, 0, 0) : si on inverse le signe du lacet dans Regard(), il obtient (+1, 0, 0) et echoue (FAIL, exit code 1).
+
+What the mouse did not allow:
+PoserTete permet de verifier automatiquement une orientation exacte sans fenetre ni souris a chaque compilation, en une fraction de seconde.

@@ -1,0 +1,8 @@
+project("MaSalle")
+    kind("ConsoleApp")
+    language("C++")
+    cppdialect("C++17")
+    files({ "src/**.cpp", "src/**.h" })
+    userenderer()
+    with filter("config:Release"):
+        optimize("Speed")

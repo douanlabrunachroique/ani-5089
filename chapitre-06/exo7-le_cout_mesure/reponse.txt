@@ -1,0 +1,8 @@
+The ratio:
+En Release, les matrices prennent ~18.3 ms pour un million d'iterations contre ~6.1 ms pour les quaternions : les matrices sont environ 3.0x plus lentes.
+
+The cost per frame:
+Pour une seule tete et une fois par image, 18.3 ms / 1 000 000 = 18.3 nanosecondes (0.00017 % du budget de 11 ms a 90 Hz).
+
+What I think of the choice:
+L'affirmation est vraie : ~18 ns par image est totalement negligeable face aux 11 ms du budget. Le simulateur a raison de privilegier la clarte du code plutot que d'optimiser ce calcul.

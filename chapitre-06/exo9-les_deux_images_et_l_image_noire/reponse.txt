@@ -1,0 +1,8 @@
+What differs most:
+Les bords verticaux des objets proches de la camera (les pieds et le plateau de la table, les montants de la porte) presentent les plus grands ecarts (jusqu'a 142), tandis que le mur du fond et le sol lointain sont beaucoup plus sombres.
+
+Why there:
+L'image de difference est une carte de disparite (et donc de distance) : plus un objet est proche des yeux, plus sa parallaxe horizontale entre l'oeil gauche et l'oeil droit est grande, ce qui cree un contour blanc brillant dans difference.png.
+
+What the black proves:
+L'image entierement noire (0 pixel different) prouve que les deux renderers produisent exactement la meme image quand les cameras sont identiques (aucun bruit ni decalage parasite) ; en revanche, elle ne prouve pas que la stereo fonctionne, puisque l'ecart entre les yeux a justement ete oublie.

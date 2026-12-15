@@ -1,0 +1,8 @@
+The order the matrix matches:
+La matrice RotationY(45) * RotationX(30) correspond exactement a yaw*pitch (qLacet * qTangage) : les deux donnent (-0.6124, 0.5000, -0.6124) a la quatrieme decimale.
+
+The order of a head:
+Une tete tourne d'abord autour de son axe horizontal local (tangage) puis autour de la verticale du monde (lacet), ce qui correspond a qLacet * qTangage : lever les yeux de 30 degres donne toujours une composante y = sin(30) = 0.5000 quel que soit le lacet.
+
+How I checked it:
+J'ai calcule a la main sin(30 deg) = 0.5000 pour la composante y du regard ; seul qLacet * qTangage (et la matrice) donne 0.5000, alors que qTangage * qLacet tombe a 0.3536.

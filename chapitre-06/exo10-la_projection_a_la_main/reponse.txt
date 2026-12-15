@@ -1,0 +1,8 @@
+Where the off-centring lives:
+Le decentrement vit dans les deux coefficients mat[2][0] = (tanRight + tanLeft) / tanWidth (decalage horizontal) et mat[2][1] = (tanUp + tanDown) / tanHeight (decalage vertical), qui deplacent le centre de projection hors du centre de l'image.
+
+What these terms are worth when symmetric:
+Quand le champ est symetrique, tanLeft = -tanRight et tanDown = -tanUp, donc les deux sommes au numerateur valent 0.0000000 et les deux coefficients de decentrement s'annulent.
+
+What else I checked:
+J'ai verifie que les seize coefficients de ma fonction Projection correspondent a ceux de NkMat4f::Perspective et de NkCamera3D::GetProj() a la precision du flottant pres (ecart max <= 1e-7).

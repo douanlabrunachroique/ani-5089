@@ -1,0 +1,8 @@
+What the world does:
+Dans le mauvais ordre (pitch*yaw), quand on tourne la tete a 360 degres avec le regard leve de 30 degres, l'horizon penche, la porte s'incline sur le cote a 90 degres, puis le regard plonge vers le sol (-30 degres) a 180 degres avant de remonter.
+
+Around which axis:
+Le monde tourne autour de l'axe Z local incline (l'axe du regard leve de 30 degres) au lieu de tourner autour de la verticale +Y : c'est ce que prouvent les hauteurs mesurees qui oscillent de +30.0 deg a -30.0 deg.
+
+The faulty order:
+Le produit fautif est pitch*yaw (qTangage * qLacet) : il applique d'abord le lacet autour de Y, puis incline l'ensemble autour de l'axe X du monde, ce qui fait rouler l'horizon et decrire un cone au regard.

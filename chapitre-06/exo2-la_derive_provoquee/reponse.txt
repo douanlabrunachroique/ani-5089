@@ -1,0 +1,10 @@
+My sensitivity:
+0.002 rad/count (soit 0.1146 deg/count).
+
+Drift speed: 27.5 deg/s
+
+Where this number comes from:
+Entre t = 2.0 s (yaw = 27.5 deg) et t = 10.0 s (yaw = 247.5 deg), la tete tourne de 220.0 deg en 8.0 s, soit 220.0 / 8.0 = 27.5 deg/s (120 images/s * 2 counts/image * 0.1146 deg/count = 27.5 deg/s).
+
+Why it does not stop:
+La colonne raw reste figee a 2 meme quand la souris ne bouge plus : NkInput.MouseRawDeltaX() conserve la derniere valeur non nulle sans etre remise a zero entre les images, donc la boucle l'additionne indefiniment a chaque image.

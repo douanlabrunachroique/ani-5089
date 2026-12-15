@@ -1,0 +1,11 @@
+With CaptureMouse alone:
+Le curseur disparait bien dans la fenetre, mais des qu'on pousse la souris vers un bord elle finit par sortir de la fenetre et cliquer sur le bureau ou une autre fenetre. CaptureMouse redirige les messages souris tant qu'un bouton est enfonce ou selon le backend, mais ne bloque pas le curseur a l'interieur du rectangle client.
+
+What holds it in:
+ClipMouseToClient(true) demande au systeme (ClipCursor sous Windows) de confiner le curseur physique a l'interieur de la zone client de la fenetre.
+
+Two presses in a row:
+En appuyant deux fois sur la touche qui capture (M), le curseur reste cache, mais un seul appui sur Echap ne le fait pas toujours reapparaitre si ShowMouse utilise un compteur interne de visibilite (il faut autant de ShowMouse(true) que de ShowMouse(false)).
+
+Closing without releasing:
+Si on ferme la fenetre avec la croix sans appeler LibererPointeur, le confinement ou l'etat de capture peut persister un instant sur le systeme. Appeler LibererPointeur(win) avant la destruction de la fenetre garantit que le curseur redevient toujours libre et visible.

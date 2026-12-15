@@ -1,0 +1,9 @@
+yaw 90, pitch 0 : expected (-1.0, 0.0, 0.0), got (-1.0000, 0.0000, 0.0000), OK
+yaw 0, pitch 0 : expected (0.0, 0.0, -1.0), got (0.0000, 0.0000, -1.0000), OK
+yaw 0, pitch 90 : expected (0.0, 1.0, 0.0), got (0.0000, 1.0000, 0.0000), OK
+exit code: 0
+
+yaw 90, pitch 0 : expected (-1.0, 0.0, 0.0), got (1.0000, 0.0000, 0.0000), FAIL
+yaw 0, pitch 0 : expected (0.0, 0.0, -1.0), got (0.0000, 0.0000, -1.0000), OK
+yaw 0, pitch 90 : expected (0.0, 1.0, 0.0), got (0.0000, 1.0000, 0.0000), OK
+exit code: 1

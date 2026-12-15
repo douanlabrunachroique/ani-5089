@@ -1,0 +1,8 @@
+When the two methods agree:
+Pour la pose neutral (tete droite, lacet = 0, roulis = 0), la droite de la tete est confondue avec +X du monde, donc l'ecart est exactement de 0.00 mm.
+
+When they diverge:
+Pour roll 30, l'ecart atteint 16.30 mm car l'axe du monde ignore l'inclinaison verticale des yeux. Pour yaw 90, l'ecart atteint 44.55 mm : les deux yeux sont decales sur l'axe X du monde (devant/derriere le regard) au lieu d'etre decales lateralement sur Z.
+
+What a visitor would feel:
+A 90 degres de lacet, l'ecart stereo lateral disparait completement : la scene devient plate et les deux yeux voient un decalage en profondeur artificiel, provoquant une fatigue visuelle et une perte immediate de relief.
