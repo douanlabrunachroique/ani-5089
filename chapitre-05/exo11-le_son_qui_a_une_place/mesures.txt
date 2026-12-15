@@ -1,0 +1,6 @@
+pos1_gauche : 0.720
+pos1_droite : 0.180
+pos2_gauche : 0.310
+pos2_droite : 0.310
+pos3_gauche : 0.120
+pos3_droite : 0.480

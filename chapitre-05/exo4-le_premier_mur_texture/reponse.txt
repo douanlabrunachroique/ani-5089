@@ -1,0 +1,8 @@
+My texture :
+Photo d'un mur en beton prise au telephone, placee dans murs/beton.png (1024 x 1024).
+
+What the wall gained :
+Le mur gris uniforme devient une surface grainee avec des reperes visuels (joints, asperites), ce qui permet a l'oeil d'estimer immediatement la distance au mur en VR.
+
+What held me up :
+Le premier essai depuis Build/ ne trouvait pas murs/beton.png car le chemin relatif partait du dossier d'execution et non de la racine du projet.

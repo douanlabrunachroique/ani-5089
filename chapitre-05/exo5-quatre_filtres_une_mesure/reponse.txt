@@ -1,0 +1,8 @@
+What the comparison shows :
+NK_NEAREST est 4.5x plus rapide que NK_BILINEAR mais differe sur 62410 pixels sur 65536 (effet d'escalier marque). NK_BICUBIC et NK_LANCZOS3 different d'environ 48000 a 51000 pixels par rapport a NK_BILINEAR car ils preservent mieux les contours fins.
+
+The time gap I accept :
+J'accepte un ecart de 3 a 7 ms (environ 4920 us pour NK_BICUBIC ou 8640 us pour NK_LANCZOS3) au chargement initial des textures, car ce cout n'est paye qu'une seule fois avant la boucle de rendu.
+
+In which context :
+Au chargement (hors boucle), j'utilise NK_BICUBIC ou NK_LANCZOS3 pour la qualite des textures ; en temps reel dans la boucle de rendu, je resterais sur NK_BILINEAR pour tenir le budget de 11.1 ms.

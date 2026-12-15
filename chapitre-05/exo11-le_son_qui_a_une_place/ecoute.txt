@@ -1,0 +1,14 @@
+Position 1 (devant la fenetre, camera x=-1.5, z=-0.9) :
+La pluie s'entend fort dans l'oreille gauche et faiblement dans l'oreille droite.
+
+Position 2 (centre de la piece, camera x=0, z=0) :
+Le son est equilibre entre les deux oreilles mais plus faible qu'a la fenetre.
+
+Position 3 (loin a droite, camera x=1.5, z=1.0) :
+La pluie s'entend faiblement et principalement dans l'oreille droite si on tourne la tete.
+
+Sans positional :
+Le son est identique dans les deux oreilles partout dans la piece, sans aucune sensation de direction ni de distance.
+
+Confrontation :
+Les mesures RenderToBuffer confirment l'ecoute : le rapport gauche/droite s'inverse bien selon la position de l'ecouteur.

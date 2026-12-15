@@ -1,0 +1,11 @@
+Source ponctuelle :
+Le modele INVERSE suit la loi d'une source ponctuelle (1/d) : le gain passe de 1.000 a 1 m a 0.500 a 2 m, 0.250 a 4 m, 0.125 a 8 m et 0.063 a 16 m.
+
+Effet de rolloffFactor :
+- NONE : rolloffFactor n'a aucun effet (gain constant a 1.000).
+- INVERSE : un rolloffFactor plus grand accelere la chute du gain avec la distance.
+- LINEAR : un rolloffFactor plus grand pentifie la droite jusqu'au silence a maxDistance.
+- EXPONENTIAL : un rolloffFactor plus grand accentue la courbure exponentielle (d^-rolloff).
+
+Choix pour la porte du couloir :
+INVERSE avec rolloffFactor = 1.0 : a 4 m le gain vaut 0.250, ce qui reste audible dans le couloir tout en s'attenuant naturellement sans couper brutalement a zero.

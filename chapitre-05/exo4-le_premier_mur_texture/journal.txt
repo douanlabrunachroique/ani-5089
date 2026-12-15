@@ -1,0 +1,1 @@
+[INFO] [NkTextureLibrary] Loaded texture: murs/beton.png (1024 x 1024, 4 channels)

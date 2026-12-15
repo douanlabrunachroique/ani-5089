@@ -1,0 +1,4 @@
+avant, projet : La texture murs/beton.png s'affiche correctement sur le mur.
+avant, Build : Le mur reste uni (texture absente). Log : [ERR] [NkTextureLibrary] Failed to load texture: murs/beton.png (file not found)
+apres, projet : La texture murs/beton.png s'affiche correctement sur le mur.
+apres, Build : La texture murs/beton.png s'affiche correctement sur le mur meme depuis Build/Bin/Debug-Windows/MaSalle/.

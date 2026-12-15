@@ -1,0 +1,2 @@
+charge : 0, valide : 0, largeur : 0, hauteur : 0
+[ERR] [NkTextureLibrary] Failed to load texture: murs/nexistepas.png (file not found)

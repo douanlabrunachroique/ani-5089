@@ -1,0 +1,8 @@
+What changed :
+Le repertoire courant de travail change entre la racine du projet et Build/Bin/Debug-Windows/MaSalle/, donc un chemin relatif ne pointe plus vers le meme dossier.
+
+What LocateResource tries :
+LocateResource cherche successivement dans le repertoire courant, puis a cote de l'executable, puis en remontant vers la racine du projet et les dossiers Resources/Assets configures.
+
+Already seen with fopen :
+Oui, c'est exactement le meme piege qu'un fopen("data.txt", "r") qui echoue des que l'on lance l'executable depuis un autre dossier que celui des sources.

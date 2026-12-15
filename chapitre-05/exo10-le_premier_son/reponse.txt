@@ -1,0 +1,8 @@
+Duree d'un tampon :
+512 echantillons a 48000 Hz donnent 512 / 48000 = 10.67 ms, ce qui correspond exactement a la latence rapportee par le moteur.
+
+Comparaison avec une image :
+A 90 Hz, une image dure 11.11 ms : un tampon audio de 512 echantillons a 48 kHz dure presque exactement le temps d'une image VR.
+
+Ordre de fermeture :
+Il faut appeler engine.Shutdown() avant de liberer le sample avec FreeSample(), car le thread audio continue de lire les donnees tant que le moteur n'est pas arrete.

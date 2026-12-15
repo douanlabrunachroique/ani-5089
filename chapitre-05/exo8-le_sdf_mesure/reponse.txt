@@ -1,0 +1,8 @@
+At three metres :
+A 3 metres, les deux panneaux (ordinaire et SDF) sont lisibles, mais le panneau SDF presente deja des contours plus nets.
+
+At fifty centimetres :
+A 50 centimetres, l'image ordinaire agrandie 8x est floue sur les bords, alors que l'image SDF reconstruite par smoothstep(0.5 - 0.05, 0.5 + 0.05, dist) reste parfaitement nette sans effet d'escalier.
+
+My conclusion :
+Un atlas SDF a 32 px (256x256 = 65 Ko) donne des lettres nettes meme agrandies 8x (64x plus de pixels), la ou un atlas ordinaire devrait monter a 128 px (1024x512 = 524 Ko, soit 8x plus de memoire) pour approcher la meme nettete.

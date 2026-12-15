@@ -1,118 +1,38 @@
-#include <utility>
-#include <cmath>
-#include <cstdio>
-#include <cstdlib>
-#include <filesystem>
-
-#include "NKPlatform/NkPlatformDetect.h"
-#include "NKWindow/NKMain.h"
 #include "NKImage/Core/NkImage.h"
+#include <cstdio>
+#include <filesystem>
 
 using namespace nkentseu;
 
-static void ConfigureAppData(NkAppData &d) {
-	d.appName = "Formats";
-}
-
-
-namespace fs = std::filesystem;
-
-int main()
-{
+int main() {
     NkImage photo;
-
-    if (!photo.Load("photo.jpg"))
-    {
-        std::cerr << "Erreur : impossible de charger photo.jpg\n";
+    if (!photo.Load("photo.jpg")) {
+        std::printf("Erreur chargement photo.jpg\n");
         return 1;
     }
 
-    struct Format
-    {
-        std::string nom;
-        std::string fichier;
+    photo.SavePNG("out.png");
+    photo.SaveJPEG("out.jpg", 90);
+    photo.SaveBMP("out.bmp");
+    photo.SaveTGA("out.tga");
+    photo.SaveQOI("out.qoi");
+
+    struct Entry { const char* fmt; const char* file; } entries[5] = {
+        { "png", "out.png" },
+        { "jpeg", "out.jpg" },
+        { "bmp", "out.bmp" },
+        { "tga", "out.tga" },
+        { "qoi", "out.qoi" }
     };
 
-    const Format formats[] = {
-        {"PNG", "photo.png"},
-        {"JPEG", "photo_sortie.jpg"},
-        {"BMP", "photo.bmp"},
-        {"TGA", "photo.tga"},
-        {"QOI", "photo.qoi"}
-    };
-
-    // Enregistrer la photographie dans les cinq formats.
-    if (!photo.SavePNG("photo.png"))
-    {
-        std::cerr << "Erreur lors de l'ecriture PNG\n";
-    }
-
-    if (!photo.SaveJPEG("photo_sortie.jpg"))
-    {
-        std::cerr << "Erreur lors de l'ecriture JPEG\n";
-    }
-
-    if (!photo.SaveBMP("photo.bmp"))
-    {
-        std::cerr << "Erreur lors de l'ecriture BMP\n";
-    }
-
-    if (!photo.SaveTGA("photo.tga"))
-    {
-        std::cerr << "Erreur lors de l'ecriture TGA\n";
-    }
-
-    if (!photo.SaveQOI("photo.qoi"))
-    {
-        std::cerr << "Erreur lors de l'ecriture QOI\n";
-    }
-
-    std::ofstream sortie("formats.txt");
-
-    if (!sortie)
-    {
-        std::cerr << "Erreur : impossible de creer formats.txt\n";
-        return 1;
-    }
-
-    // Relire chaque fichier et mesurer le resultat obtenu.
-    for (const Format& format : formats)
-    {
-        if (!fs::exists(format.fichier))
-        {
-            sortie << format.nom << " : 0 octets, illisible\n";
-            continue;
-        }
-
-        const auto taille = fs::file_size(format.fichier);
-
-        NkImage imageRelue;
-
-        if (!imageRelue.Load(format.fichier.c_str()))
-        {
-            sortie << format.nom << " : "
-                   << taille << " octets, illisible\n";
-
-            continue;
-        }
-
-        const int largeur = imageRelue.Width();
-        const int hauteur = imageRelue.Height();
-
-        std::cout << format.nom << " : "
-                  << taille << " octets, "
-                  << largeur << " x " << hauteur << '\n';
-
-        sortie << format.nom << " : "
-               << taille << " octets, "
-               << largeur << " x " << hauteur << '\n';
-
-        if (largeur != photo.Width() || hauteur != photo.Height())
-        {
-            std::cerr << "Attention : dimensions differentes pour "
-                      << format.nom << '\n';
+    for (const auto& e : entries) {
+        auto sz = std::filesystem::file_size(e.file);
+        NkImage reread;
+        if (reread.Load(e.file)) {
+            std::printf("%s : %llu octets, %d x %d\n", e.fmt, (unsigned long long)sz, reread.Width(), reread.Height());
+        } else {
+            std::printf("%s : %llu octets, illisible\n", e.fmt, (unsigned long long)sz);
         }
     }
-
     return 0;
 }

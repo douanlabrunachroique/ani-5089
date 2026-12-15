@@ -1,0 +1,11 @@
+atlas : 256 x 128
+image : 92 x 39
+
+My font and its size :
+Police embarquee Inter a 32 pixels (NkEmbeddedFontId::Inter, 32.f), sans aucun fichier externe.
+
+At three metres :
+A 3 metres (-0.70 ; 1.70 ; 1.00), le mot « Sortie » au-dessus de la porte reste lisible mais ses contours paraissent legerement adoucis.
+
+At fifty centimetres :
+A 50 centimetres (-0.70 ; 2.20 ; -1.50), les pixels de l'atlas 256x128 (hauteur 39 px) deviennent visibles et les bords des lettres montrent un flou/crenelage marque.

@@ -1,0 +1,4 @@
+sampleRate : 48000 Hz
+channels : 2
+bufferFrames : 512
+latencyMs : 10.67 ms
