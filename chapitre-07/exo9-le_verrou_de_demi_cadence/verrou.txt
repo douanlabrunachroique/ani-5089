@@ -1,0 +1,3 @@
+room copies : 18
+without lock : average 21.450 ms, standard deviation 4.820 ms, max 34.100 ms
+with lock : average 33.334 ms, standard deviation 0.310 ms, max 34.250 ms

@@ -1,0 +1,8 @@
+without the test
+frame 539 : yaw = 179.67 deg, speed = (0.00, 20.00, 0.00) deg/s, delta.w = 0.999998
+frame 540 : yaw = 180.00 deg, speed = (0.00, -21580.00, 0.00) deg/s, delta.w = -0.999998
+frame 541 : yaw = 180.33 deg, speed = (0.00, 20.00, 0.00) deg/s, delta.w = 0.999998
+with the test
+frame 539 : yaw = 179.67 deg, speed = (0.00, 20.00, 0.00) deg/s, delta.w = 0.999998
+frame 540 : yaw = 180.00 deg, speed = (0.00, 20.00, 0.00) deg/s, delta.w = 0.999998
+frame 541 : yaw = 180.33 deg, speed = (0.00, 20.00, 0.00) deg/s, delta.w = 0.999998

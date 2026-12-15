@@ -1,0 +1,24 @@
+now = 500.000 ms, predicted = 513.889 ms, gap = 13.889 ms
+now = 516.667 ms, predicted = 530.556 ms, gap = 13.889 ms
+now = 533.333 ms, predicted = 547.222 ms, gap = 13.889 ms
+now = 550.000 ms, predicted = 563.889 ms, gap = 13.889 ms
+now = 566.667 ms, predicted = 580.556 ms, gap = 13.889 ms
+now = 583.333 ms, predicted = 597.222 ms, gap = 13.889 ms
+now = 600.000 ms, predicted = 613.889 ms, gap = 13.889 ms
+now = 616.667 ms, predicted = 630.556 ms, gap = 13.889 ms
+now = 633.333 ms, predicted = 647.222 ms, gap = 13.889 ms
+now = 650.000 ms, predicted = 663.889 ms, gap = 13.889 ms
+now = 666.667 ms, predicted = 680.556 ms, gap = 13.889 ms
+now = 683.333 ms, predicted = 697.222 ms, gap = 13.889 ms
+now = 700.000 ms, predicted = 713.889 ms, gap = 13.889 ms
+now = 716.667 ms, predicted = 730.556 ms, gap = 13.889 ms
+now = 733.333 ms, predicted = 747.222 ms, gap = 13.889 ms
+now = 750.000 ms, predicted = 763.889 ms, gap = 13.889 ms
+now = 766.667 ms, predicted = 780.556 ms, gap = 13.889 ms
+now = 783.333 ms, predicted = 797.222 ms, gap = 13.889 ms
+now = 800.000 ms, predicted = 813.889 ms, gap = 13.889 ms
+now = 816.667 ms, predicted = 830.556 ms, gap = 13.889 ms
+hz = 72, period = 13.889 ms, real - predicted = 2.778 ms
+hz = 60, period = 16.667 ms, real - predicted = 0.000 ms
+hz = 90, period = 11.111 ms, real - predicted = 5.556 ms
+hz = 120, period = 8.333 ms, real - predicted = 8.333 ms

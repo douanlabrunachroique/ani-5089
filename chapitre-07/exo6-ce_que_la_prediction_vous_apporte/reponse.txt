@@ -1,0 +1,8 @@
+My two gestures:
+J'ai choisi un geste lent (45 degres en 1200 ms, comme suivre un objet du regard) et un demi-tour brusque (180 degres en 250 ms, comme se retourner d'un coup vers un bruit).
+
+Where it helps least:
+C'est sur le demi-tour brusque (ratio 9.11) que la prediction aide le moins en ratio, contre 43.33 sur le geste lent et 14.60 sur le quart de tour.
+
+Why there:
+Le modele suppose une vitesse constante sur la periode ; or un demi-tour en 250 ms a une tres forte acceleration au depart et a l'arrivee, ce qui ecarte la vitesse instantanee de la vitesse moyenne sur l'intervalle.

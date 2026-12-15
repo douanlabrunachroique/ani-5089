@@ -1,0 +1,8 @@
+The scripted series:
+La serie scriptee (MASALLE_TOUR=30) est parfaitement stable a (0.00, 30.00, 0.00) deg/s sur les 20 images.
+
+The mouse series:
+La serie a la souris oscille entre -24.90 et -34.50 deg/s sur Y, avec de petites composantes parasites sur X et Z (-1.5 a +2.1 deg/s).
+
+Where the noise comes from:
+Puisque la serie scriptee avec le meme dt est parfaitement lisse, le bruit ne vient pas du calcul ni de l'horloge mais de l'echantillonnage discret de la souris (counts entiers et micro-variations de la main).

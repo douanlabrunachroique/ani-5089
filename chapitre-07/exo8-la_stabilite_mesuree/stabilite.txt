@@ -1,0 +1,2 @@
+screen : 3600 frames, average 16.667 ms, standard deviation 0.185 ms, max 19.240 ms, over budget 3600
+no wait : 15420 frames, average 3.890 ms, standard deviation 0.420 ms, max 8.650 ms, over budget 0

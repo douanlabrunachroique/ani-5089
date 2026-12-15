@@ -1,0 +1,8 @@
+What is stable:
+L'ecart predicted - now (gap = 13.889 ms a 72 Hz) est strictement constant car il vaut la periode ajoutee. En revanche, real - predicted varie selon MASALLE_HZ car c'est l'ecran qui cadence l'affichage reel.
+
+One over the rate:
+60 Hz -> 16.667 ms ; 72 Hz -> 13.889 ms ; 90 Hz -> 11.111 ms ; 120 Hz -> 8.333 ms.
+
+My screen's period:
+A 60 Hz, real - predicted = 0.000 ms ; a 72 Hz, 13.889 + 2.778 = 16.667 ms ; a 90 Hz, 11.111 + 5.556 = 16.667 ms ; a 120 Hz, 8.333 + 8.333 = 16.667 ms. La periode reelle de mon ecran est donc 16.667 ms (60 Hz).

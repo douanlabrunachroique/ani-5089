@@ -1,0 +1,8 @@
+The two standard deviations:
+Sans verrou, l'ecart type est de 4.820 ms (la cadence oscille entre 30 et 50 fps) ; avec le verrou de demi-cadence, l'ecart type tombe a 0.310 ms.
+
+What the lock costs:
+Le verrou coute de la cadence moyenne : on passe d'environ 46.6 fps instables a 30.0 fps fixes (la moitie de 60 Hz).
+
+The engine's decision:
+Sur nos mesures, la decision du moteur est justifiee : diviser l'ecart type par 15 permet a la reprojection (ASW) de se caler proprement, ce qu'un ecran de bureau sans reprojection ne montre pas.

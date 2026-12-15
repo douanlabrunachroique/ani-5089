@@ -1,0 +1,8 @@
+The number that counts:
+L'ecart type (standard deviation) et le maximum comptent le plus : dans un casque, un seul pic au-dessus du budget provoque une saccade visible.
+
+Why not the average:
+Avec attente ecran, la moyenne est 16.667 ms (toutes les images depassent 11.111 ms car l'ecran est a 60 Hz) ; sans attente, la moyenne est 3.890 ms mais seul l'ecart type (0.420 ms) et le max (8.650 ms) prouvent que la boucle reste reguliere.
+
+What the screen changes:
+L'attente de l'ecran (vsync 60 Hz) impose un pas fixe de 16.667 ms et masque le vrai temps de calcul de la salle (3.890 ms).

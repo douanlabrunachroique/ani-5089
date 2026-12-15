@@ -1,0 +1,8 @@
+The gain:
+0.985 / 0.142 = 6.94 (la prediction reduit l'erreur moyenne d'un facteur ~6.9).
+
+Where the remaining error comes from:
+Le modele suppose une vitesse angulaire constante entre deux images, alors que la main accelere, ralentit et introduit du bruit d'echantillonnage a la souris.
+
+The factor of ten:
+Sur ces 1000 images (dont ~180 images immobiles), le ratio obtenu est 6.94, inferieur au facteur 10 annonce, justement a cause des changements de vitesse de la main et des images immobiles qui pesent dans la moyenne.

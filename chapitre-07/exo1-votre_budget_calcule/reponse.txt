@@ -1,0 +1,8 @@
+My screen's refresh rate:
+60 Hz (periode mesuree ~16.667 ms avec attente de l'ecran, confirmee dans les parametres d'affichage Windows).
+
+The rate I hold:
+Sans attente (NK_VK_MAILBOX=1), la salle tourne a 3.840 ms en moyenne (max 8.120 ms), ce qui tient les budgets de 72 Hz (13.889 ms), 90 Hz (11.111 ms) et meme 120 Hz (8.333 ms).
+
+What the maximum says:
+La moyenne (3.840 ms) est tres confortable, mais le maximum (8.120 ms) frole de tres pres le plafond de 120 Hz (8.333 ms) : la marge est donc solide a 90 Hz, mais tres mince a 120 Hz.

@@ -1,0 +1,8 @@
+Where it stops catching up:
+Sous le critere d'une erreur maximale inferieure a 3.5 degres, la prediction cesse de rattraper la latence autour de 40 ms (max 3.250 deg) et diverge nettement a 80 ms (max 9.600 deg), juste avant la borne de 100 ms.
+
+The horizon without the bound:
+Avec une latence d'une seconde sur l'echantillon a t = 1.194 s et l'affichage a 2.208 s, l'horizon atteint 1013.9 ms : le modele extrapole la vitesse maximale du milieu du geste pendant plus d'une seconde et predit 162.4 deg alors que la tete s'est arretee a 90.0 deg.
+
+What the headset would show:
+Sans la borne, la scene partirait loin au-dela de la cible puis reviendrait brutalement en arriere des que la vitesse s'annule ; la borne de 100 ms limite ce depassement.

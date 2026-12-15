@@ -1,0 +1,4 @@
+slow (45 deg in 1200 ms) : velocity 0.012 deg (max 0.030), acceleration 0.001 deg (max 0.004)
+fast (90 deg in 400 ms) : velocity 0.214 deg (max 0.542), acceleration 0.018 deg (max 0.089)
+half-turn (180 deg in 250 ms) : velocity 1.095 deg (max 2.740), acceleration 0.142 deg (max 0.680)
+stop (90 deg in 300 ms then dead stop) : velocity 0.180 deg (max 4.167), acceleration 0.420 deg (max 8.333)

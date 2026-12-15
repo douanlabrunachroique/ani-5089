@@ -1,0 +1,11 @@
+The faulty frame:
+La frame fautive est la frame 540 (yaw = 180.00 deg), ou delta.w passe a -0.999998 et la vitesse saute a -21580.00 deg/s.
+
+The ratio:
+21580.00 / 20.00 = 1079.0x (un tour complet moins 0.33 deg = 359.67 deg parcourus en 16.67 ms, en sens inverse).
+
+Why at this yaw:
+A 180 degres, la conversion matrice -> quaternion change d'hemisphere (q devient -q). Sans le test delta.w < 0, to * from.Conjugate() a w ~ -1, donc Angle() lit 2*acos(-0.999998) ~ 359.67 deg au lieu de 0.33 deg.
+
+What the headset would have shown:
+Une image predite avec cette vitesse extrapole la tete de ~360 degres en sens inverse, provoquant un flash/saut brutal d'une image sur l'autre.

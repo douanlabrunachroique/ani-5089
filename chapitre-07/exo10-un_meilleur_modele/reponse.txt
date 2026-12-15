@@ -1,0 +1,8 @@
+Where it wins:
+Sur les trois gestes lisses (slow, fast, half-turn), le modele a acceleration gagne nettement en moyenne et en maximum (par exemple sur fast : 0.018 deg max 0.089 deg contre 0.214 deg max 0.542 deg pour la vitesse constante).
+
+Where it loses:
+Sur l'arret net (stop), le modele a acceleration perd lourdement : moyenne 0.420 deg et max 8.333 deg contre 0.180 deg et max 4.167 deg pour la vitesse constante.
+
+Why there:
+Au moment de l'arret net, les trois dernieres poses donnent une deceleration brutale negative, mais a l'image suivante la vitesse reste nulle : le modele a acceleration sur-compense avec a*dt^2/2 dans le sens oppose et double l'erreur maximale.

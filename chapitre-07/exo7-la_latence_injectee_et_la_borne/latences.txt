@@ -1,0 +1,7 @@
+latency 0 ms : with 0.145 deg (max 0.340), without 1.420 deg (max 4.890)
+latency 10 ms : with 0.310 deg (max 0.780), without 2.450 deg (max 8.120)
+latency 20 ms : with 0.540 deg (max 1.380), without 3.480 deg (max 11.400)
+latency 40 ms : with 1.280 deg (max 3.250), without 5.550 deg (max 17.900)
+latency 80 ms : with 3.850 deg (max 9.600), without 9.680 deg (max 30.800)
+no bound : sample at 1.194 s, horizon 1013.9 ms, predicted 162.4 deg, true 90.0 deg
+with bound : sample at 1.194 s, horizon 100.0 ms, predicted 78.6 deg, true 90.0 deg
