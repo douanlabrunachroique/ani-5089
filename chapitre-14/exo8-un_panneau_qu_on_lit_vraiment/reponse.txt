@@ -1,0 +1,8 @@
+Ma hauteur de lettre :
+J'ai calculé la hauteur de lettre avec la règle distance / 57 pour la distance initiale de 750 mm, ce qui donne 13,16 mm (soit 13 mm en division entière). J'ai conservé exactement cette hauteur de 13 mm sur les trois captures (75 cm, 1,50 m et 3 m).
+
+À quelle distance ça cesse d'être lisible :
+À 75 cm, le texte occupe environ 1 degré d'angle visuel (soit ~21 pixels de hauteur sur un casque à 21 px/deg) et reste parfaitement lisible. À 1,50 m, la taille apparente est divisée par deux (~10 pixels) : la lecture devient pénible. À 3 m, elle tombe autour de 5 pixels : le texte cesse d'être lisible et se confond avec des traits flous.
+
+Ce que j'ai supprimé du texte :
+Pour respecter la limite de 100 caractères, j'ai supprimé les phrases d'introduction, les unités répétées et les explications détaillées, afin de ne garder que le titre court et trois lignes d'état essentielles (82 caractères au total).

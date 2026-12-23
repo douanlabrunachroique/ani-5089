@@ -1,0 +1,8 @@
+Mon seuil de produit scalaire :
+J'ai fixé le seuil du produit scalaire entre la normale de la paume gauche et le vecteur allant du poignet vers la tête à 0,65 (soit un angle d'environ 49 degrés). En dessous de ce seuil, lorsque le poignet est baissé ou tourné sur le côté, le menu reste caché ; au-dessus, il s'affiche nettement face à l'utilisateur.
+
+Pourquoi j'emploie la pose de visée :
+J'emploie la pose de visée (aim pose) de la main droite plutôt que la pose de paume (grip pose) parce que la pose de visée est alignée avec l'index et le rayon naturel du pointeur. La pose de paume pointe vers le sol ou l'avant-bras selon la prise, ce qui obligerait à casser le poignet pour viser un bouton.
+
+Ce que j'ai ajusté pour qu'on ne rate pas les boutons :
+J'ai élargi chaque bouton du menu à au moins 45 mm de côté à 40 cm de distance (soit plus de 6 degrés d'angle visuel, bien au-dessus du minimum de 1,5 degré), ajouté un espacement de 12 mm entre les boutons et dessiné un rayon de visée continu avec un point d'impact visible sur le panneau.

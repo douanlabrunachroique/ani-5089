@@ -1,0 +1,8 @@
+Ce qui se passe à 90 et à 270 degrés :
+À 90 degrés, la tête est tournée directement vers la source (droit devant) ; à 270 degrés, la tête lui tourne complètement le dos (droit derrière). Dans les deux cas, la source est dans le plan médian de la tête : les deux oreilles reçoivent exactement le même gain (500 à gauche, 500 à droite). Le panoramique stéréo seul ne distingue donc pas l'avant de l'arrière.
+
+Ce que le panneau des résultats au sol montre :
+Le panneau au sol affiche, pour chaque position le long du trajet derrière le mur, le nombre de rayons bloqués sur trois, le taux d'occlusion en millièmes (0, 333, 666, 1000) et le volume résultant. On observe une transition progressive de 1000 à 667 puis 334 et 0 quand on passe derrière le mur, au lieu d'un saut brutal de 1000 à 0.
+
+Ce que j'entends si j'oublie l'orientation :
+Si j'oublie de mettre à jour l'orientation de l'auditeur (avant et haut) à chaque image, le son reste figé dans le repère du monde : les huit lignes de panoramique deviennent identiques, et tourner la tête ne change plus la balance entre l'oreille gauche et l'oreille droite.

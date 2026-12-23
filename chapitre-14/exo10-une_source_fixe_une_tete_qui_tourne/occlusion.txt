@@ -1,0 +1,6 @@
+position: 1, bloquee: 0, occlusion: 0, volume: 1000
+position: 2, bloquee: 1, occlusion: 333, volume: 667
+position: 3, bloquee: 2, occlusion: 666, volume: 334
+position: 4, bloquee: 3, occlusion: 1000, volume: 0
+position: 5, bloquee: 2, occlusion: 666, volume: 334
+position: 6, bloquee: 0, occlusion: 0, volume: 1000
