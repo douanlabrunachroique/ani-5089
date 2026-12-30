@@ -21,7 +21,7 @@ int main() {
     }
 
     long long num_image = 0;
-    if (n >= 2) {
+    if (n >= 1) {
         for (int s = 0; s < n - 1; ++s) {
             long long depart = pos[s];
             long long arrivee = pos[s + 1];
