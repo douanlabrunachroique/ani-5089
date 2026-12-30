@@ -23,12 +23,12 @@ int main() {
 
         std::string verdict;
         if (action == "SAISIR") {
-            if (prop == hote) {
-                proprietaire[objet] = acteur;
-                verdict = "ACCORDE";
-            } else if (prop == acteur) {
+            if (prop == acteur) {
                 verdict = "DEJA A VOUS";
                 ++refus;
+            } else if (prop == hote) {
+                proprietaire[objet] = acteur;
+                verdict = "ACCORDE";
             } else {
                 verdict = "TENU PAR " + prop;
                 ++refus;
