@@ -1,0 +1,8 @@
+Ce que je vois si je me dessine moi-même :
+Si je ne filtre pas mon propre identifiant, je dessine ma propre tête à l'endroit exact où se trouvent mes yeux : l'écran est alors rempli d'une couleur unie (l'intérieur du cube de tête) qui bouche toute la vue de la salle.
+
+Comment je sais où l'autre regarde :
+Le cube de tête est orienté selon la pose reçue et porte un repère visible sur sa face avant (un bandeau ou une visière contrastée), ce qui permet de voir immédiatement dans quelle direction le participant distant regarde.
+
+Pourquoi trois cubes suffisent :
+La tête et les deux mains portent l'essentiel de l'intention et de la présence d'une personne en VR (où elle regarde, ce qu'elle montre et ce qu'elle saisit), sans nécessiter de squelette complet ni d'animation complexe des bras qui risqueraient de se plier de travers.

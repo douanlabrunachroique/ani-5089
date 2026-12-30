@@ -1,0 +1,8 @@
+Mon débit à vingt hertz :
+Avec 92 octets par personne et par envoi (3 poses de 28 octets plus 8 octets d'en-tête), le débit à 20 Hz est de 3 680 octets/s pour 2 personnes, 14 720 octets/s pour 8 personnes et 29 440 octets/s pour 16 personnes.
+
+Ce que coûte la cadence d'affichage :
+Envoyer à la cadence d'affichage (72 Hz) au lieu de 20 Hz multiplie le débit par 3,6 : on passe de 14 720 à 52 992 octets/s pour 8 personnes, et de 29 440 à 105 984 octets/s pour 16 personnes, sans gain réel puisque l'interpolation côté récepteur suffit.
+
+Ce que je fais quand plus rien n'arrive :
+J'extrapole la position à partir de la dernière vitesse connue, mais en bornant strictement cette extrapolation à 100 millisecondes maximum ; au-delà, je fige le participant à sa dernière position extrapolée pour éviter qu'il ne dérive indéfiniment.

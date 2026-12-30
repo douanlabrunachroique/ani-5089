@@ -1,0 +1,8 @@
+Mes deux ports :
+Le port de balise est 7776 (UDP diffusion locale, une balise par seconde) et le port de jeu est 7777 (distinct du port de balise pour ne pas mélanger la découverte et les paquets de poses).
+
+Comment je retire un hôte parti :
+Je conserve l'instant de la dernière balise reçue pour chaque adresse IP et, à chaque image, je retire de la liste tout hôte dont l'âge dépasse le délai de péremption de 3000 millisecondes.
+
+Quand la saisie manuelle sert :
+La saisie manuelle d'une adresse IP sert de secours lorsque le réseau de la salle bloque ou filtre les paquets de diffusion UDP (par exemple sur certains réseaux Wi-Fi d'établissement ou entre deux sous-réseaux différents).
